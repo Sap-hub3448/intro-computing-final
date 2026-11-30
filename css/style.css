@@ -128,3 +128,29 @@ video {
         max-height: 300px;
     }
 }
+/* GitHub Repository Button */
+
+.github-button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.github-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Terminal Commands */
+
+code {
+    background-color: #0f172a;
+    color: #93c5fd;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
