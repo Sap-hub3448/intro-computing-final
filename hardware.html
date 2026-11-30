@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <title>Hardware Explained</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Inside the Machine</h1>
+    <p>Hardware Explained</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="video.html">Hardware Video</a>
+    <a href="hardware.html">Hardware Explained</a>
+    <a href="github.html">GitHub</a>
+</nav>
+
+<main>
+    <h2>Project Overview</h2>
+
+    <p>The objective of this project is to repurpose
+    enterprise storage hardware to increase the number
+    of drives that can be sanitized using a single
+    instance of Cedar software.</p>
+
+    <section class="hardware-card">
+        <img src="images/sas-hba.jpeg"
+        alt="Dell SAS Host Bus Adapter">
+
+        <div>
+            <h2>SAS Host Bus Adapter</h2>
+
+            <p>A Host Bus Adapter, or HBA, allows a
+            computer to communicate with external
+            storage devices.</p>
+
+            <p>The SAS HBA connects to the desktop
+            motherboard through a PCIe slot and
+            provides external SAS ports for connecting
+            storage enclosures.</p>
+        </div>
+    </section>
+
+    <section class="hardware-card">
+        <img src="images/mini-sas-cable.jpeg"
+        alt="External Mini-SAS cable">
+
+        <div>
+            <h2>SFF-8088 Mini-SAS Cable</h2>
+
+            <p>SAS stands for Serial Attached SCSI.
+            It is a communication technology commonly
+            used in enterprise storage systems.</p>
+
+            <p>The SFF-8088 cable connects the SAS HBA
+            to the external storage enclosure, allowing
+            the desktop to communicate with multiple
+            storage drives.</p>
+        </div>
+    </section>
+
+    <section class="hardware-card">
+        <img src="images/vnx-array-front.jpeg"
+        alt="Front of EMC VNX storage array">
+
+        <div>
+            <h2>EMC VNX Storage Array</h2>
+
+            <p>The EMC VNX is an enterprise storage
+            system designed to provide large amounts
+            of data storage.</p>
+
+            <p>The front of the array contains multiple
+            disk array enclosures, each capable of
+            housing numerous storage drives.</p>
+
+            <p>Repurposing these enclosures could
+            significantly increase the capacity of
+            a drive sanitization station.</p>
+        </div>
+    </section>
+
+    <section class="hardware-card">
+        <img src="images/vnx-array-rear.jpeg"
+        alt="Rear of EMC VNX storage array">
+
+        <div>
+            <h2>Enclosure Connectivity</h2>
+
+            <p>The rear of the storage array contains
+            power supplies, cooling systems, SAS
+            connections and enclosure modules.</p>
+
+            <p>SAS expanders allow multiple drives
+            to communicate through shared SAS
+            connections.</p>
+
+            <p>This architecture makes it possible
+            to connect many storage drives to a
+            single host computer.</p>
+        </div>
+    </section>
+
+    <h2>Project Results</h2>
+
+    <p>The initial proof of concept demonstrated
+    that Cedar could recognize a storage drive
+    installed in an external EMC VNX enclosure
+    through a SAS HBA.</p>
+
+    <p>The long-term goal is to expand this system
+    to support the simultaneous sanitization of
+    hundreds of storage drives.</p>
+
+</main>
+
+<footer>
+    <p>Intro to Computing | Final Project</p>
+</footer>
+
+</body>
+</html>

@@ -45,7 +45,7 @@ nav a {
 }
 
 nav a:hover {
-	background-color: #2563eb
+	background-color: #2563eb;
 }
 
 /* Main Content */
@@ -91,4 +91,40 @@ video {
 	background-color: #000000;
 	border: 2px solid #334155;
 	box-sizing: border-box;
+}
+/* Hardware Cards */
+
+.hardware-card {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 25px;
+    align-items: center;
+    background-color: #0f172a;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 10px;
+    border: 1px solid #334155;
+}
+
+.hardware-card img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.hardware-card h2 {
+    margin-top: 0;
+}
+
+/* Mobile Hardware Layout */
+
+@media (max-width: 600px) {
+    .hardware-card {
+        grid-template-columns: 1fr;
+    }
+
+    .hardware-card img {
+        max-height: 300px;
+    }
 }
